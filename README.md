@@ -1,4 +1,5 @@
 # Diabetes Prediction Using Machine Learning
+[Live Application](YOUR_STREAMLIT_URL)
 ## Project Overview
 This project implements a hyperparameter-tuned Random Forest classifier to predict diabetes classification using eight medical and demographic features. The project covers the complete machine learning lifecycle, including data preprocessing, model comparison, hyperparameter optimization, decision threshold selection, model evaluation, and application deployment.
 
