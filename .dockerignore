@@ -1,0 +1,15 @@
+*.ipynb
+*.csv
+__pycache__/
+*.pyc
+.git/
+.DS_Store
+.ipynb_checkpoints/
+.env
+.venv/
+.streamlit/secrets.toml
+notebooks/
+tests/
+docs/
+assets/
+.vscode/
