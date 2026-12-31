@@ -1,4 +1,5 @@
 # Diabetes Prediction Using Machine Learning
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sakshyam-diabetes-prediction.streamlit.app)
 
 ## Project Overview
 This project implements a hyperparameter-tuned Random Forest classifier to predict diabetes classification using eight medical and demographic features. The project covers the complete machine learning lifecycle, including data preprocessing, model comparison, hyperparameter optimization, decision threshold selection, model evaluation, and application deployment.
@@ -156,6 +157,12 @@ diabetes_prediction/<br>
 ```
 
 ## Installation and Usage
+### Clone the Repository
+```bash
+git clone https://github.com/sakshyam-tandukar/diabetes-prediction.git
+cd diabetes-prediction
+```
+
 ### Method 1 — Local Python environment
 ``` bash
 conda create -n diabetes_ml python=3.13
